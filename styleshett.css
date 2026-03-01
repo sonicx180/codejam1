@@ -1,0 +1,170 @@
+/* General Page Styling */
+body {
+  font-family:
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif; /* Sets the typeface for the whole page */
+  background-color: #f1e9e9; /* Palette: soft background */
+  color: #15173d; /* Palette: primary text */
+  display: flex; /* Enables Flexbox layout to align content */
+  flex-direction: column; /* Stacks children elements vertically */
+  align-items: center; /* Centers elements horizontally ----- NEW */
+  padding: 40px 20px; /* Adds space inside the body edges */
+  margin: 0; /* Removes default browser outer spacing */
+}
+
+h1 {
+  color: #982598; /* Palette: accent title */
+  margin-bottom: 30px; /* Adds space below the heading */
+  font-weight: 600; /* Makes the title font semi-bold */
+  font-size: 35px; /* Sets paragraph text size */
+}
+
+/* Container Card */
+body > div,
+.container {
+  background: #eca6ff; /* Palette: card surface */
+  padding: 30px; /* Adds internal spacing around content */
+  border-radius: 12px; /* Rounds the corners of the card */
+  box-shadow: 0 4px 15px rgba(21, 23, 61, 0.18); /* Adds a subtle drop shadow */
+  max-width: 500px; /* Limits the card width for readability */
+  width: 100%; /* Allows card to shrink on smaller screens */
+  text-align: center;
+}
+
+p {
+  font-size: 18px; /* Sets paragraph text size */
+  font-weight: bold; /* Makes paragraph text bold */
+  margin: 15px 0 5px 0; /* Spacing: top, right, bottom, left */
+  color: #15173d; /* Palette: readable body text */
+}
+
+/* Input & Select Styling */
+input,
+select {
+  width: 100%; /* Sets width of input/dropdown elements */
+  padding: 12px; /* Adds space inside the input boxes */
+  margin-bottom: 10px; /* Adds space below each input */
+  border: 3px solid #1ada34; /* Palette: control border */
+  background-color: #f1e9e9;
+  color: #15173d;
+  border-radius: 6px; /* Rounds the corners of inputs */
+  font-size: 16px; /* Sets text size inside inputs */
+  box-sizing: border-box; /* Includes padding/border in the width calculation */
+  transition: border-color 0.3s ease; /* Smoothly fades border color changes */
+}
+
+/* Focus state for active elements */
+input:focus,
+select:focus {
+  outline: none; /* Removes the default blue browser outline */
+  border-color: #15173d; /* Palette: stronger focus border */
+  box-shadow: 0 0 5px rgba(21, 23, 61, 0.25); /* Palette: soft focus glow */
+}
+
+/* Button Styling */
+button {
+  width: 100%; /* Makes button span the full width of container */
+  background-color: #000000; /* Palette: button color */
+  color: #f1e9e9; /* Palette: button text */
+  padding: 14px; /* Increases button height with padding */
+  border: none; /* Removes default button border */
+  border-radius: 6px; /* Rounds button corners */
+  font-size: 18px; /* Increases button text size */
+  font-weight: 600; /* Makes button text semi-bold */
+  cursor: pointer; /* Shows hand icon when hovering */
+  transition: background-color 0.3s ease; /* Smoothly fades background color */
+  margin-top: 20px; /* Adds space above the button */
+}
+
+button:hover {
+  background-color: #15173d; /* Palette: hover color */
+}
+
+/* Result Display Styling */
+#result {
+  margin-top: 25px; /* Adds space above the result section */
+  padding: 15px; /* Adds space inside the result box */
+  background-color: #f1e9e9; /* Palette: soft background */
+  border-radius: 8px; /* Rounds result box corners */
+  text-align: center; /* Centers text inside the box */
+  color: #15173d; /* Palette: result text color */
+  min-height: 50px; /* Ensures box has height even when empty */
+}
+
+/* ------------------ NEW  ---------------- */
+/* This makes the left and right sides sit next to each other */
+.main-container {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  max-width: 1100px; /* Allows enough room for side-by-side layout */
+  width: 100%;
+  background: #f1e9e9;
+  padding: 30px;
+}
+
+#dashboard-container {
+  max-width: 900px;
+  width: 100%;
+  margin-top: 24px;
+  background: #f7c4e6;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(21, 23, 61, 0.18);
+}
+
+.tab-header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.tab-link {
+  width: auto;
+  margin-top: 0;
+  padding: 10px 14px;
+  background: #f1e9e9;
+  color: #15173d;
+}
+
+.tab-link.active,
+.tab-link:hover {
+  background: #982598;
+  color: #f1e9e9;
+}
+
+.tab-content {
+  background: #f1e9e9;
+  border-left: 4px solid #15173d;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+#disease {
+  background: #e491c9;
+  border: 1px solid #982598;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 10px 0;
+}
+
+#disease a {
+  color: #15173d;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#disease a:hover {
+  color: #982598;
+}
+
+/* This ensures both sides take up equal space */
+.left-side,
+.right-side {
+  flex: 1; /* Forces both sides to share the width equally */
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  padding: 30px;
+}
